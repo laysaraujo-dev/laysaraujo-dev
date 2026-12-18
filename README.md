@@ -1,9 +1,8 @@
 
 
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4B0082,50:8A2BE2,100:D8B4FE&height=180&section=header&text=Lays%20Araújo&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvedora%20Front-end%20em%20formação&descAlignY=58&descSize=16"/>
-
+  <img src="./banner.png" width="100%" alt="Lays Araújo - Desenvolvedora em formação">
+</div>
 ### 👩🏻‍💻 Olá! Seja bem-vindo(a) ao meu GitHub!
 
 <p>
