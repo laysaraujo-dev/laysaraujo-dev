@@ -11,6 +11,10 @@
 🎓 Cursando Análise e Desenvolvimento de Sistemas
 
 Atualmente estou aprofundando meus conhecimentos em **JavaScript** e desenvolvendo projetos práticos utilizando **HTML, CSS e JavaScript** para fortalecer minhas habilidades na área de tecnologia.
+<div align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=laysaraujo-dev&show_icons=true&theme=midnight-purple&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=laysaraujo-dev&layout=compact&theme=midnight-purple&hide_border=true" />
+</div>
  <div>
    <a href="https://github.com/lays-araujooo15">
 </div>
@@ -21,6 +25,7 @@ Atualmente estou aprofundando meus conhecimentos em **JavaScript** e desenvolven
 </div>
 <br>
 <div> 
+  
   <a href="https://instagram.com/araujo_l0" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
   <a href = "mailto:laysaraujo194@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
   <a href="https://linkedin.com/in/lays-araújo-739231252" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
