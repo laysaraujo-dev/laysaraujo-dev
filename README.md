@@ -25,5 +25,19 @@ Atualmente estou aprofundando meus conhecimentos em **JavaScript** e desenvolven
 </div>
 
 
+---
+
+<h2 align="center">GitHub Statistics</h2>
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=laysaraujo-dev&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true" />
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=laysaraujo-dev&layout=compact&theme=midnight-purple&hide_border=true" />
+
+</div>
+
+
+
 
 
