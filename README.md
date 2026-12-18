@@ -3,74 +3,27 @@
 <div align="center">
   <img src="./banner.png" width="100%" alt="Lays Araújo - Desenvolvedora em formação">
 </div>
-### 👩🏻‍💻 Olá! Seja bem-vindo(a) ao meu GitHub!
 
-<p>
-  Sou estudante de Análise e Desenvolvimento de Sistemas, 
-  técnica em Desenvolvimento de Sistemas e apaixonada por tecnologia.
-</p>
+## Bem-vindo(a) ao perfil de Lays 😁
+💻 Técnica em Desenvolvimento de Sistemas  
+🎓 Cursando Análise e Desenvolvimento de Sistemas
 
-<p>
-  Meu objetivo é transformar conhecimento em soluções através 
-  do desenvolvimento web, sempre buscando aprender e evoluir.
-</p>
-
+Atualmente estou aprofundando meus conhecimentos em **JavaScript** e desenvolvendo projetos práticos utilizando **HTML, CSS e JavaScript** para fortalecer minhas habilidades na área de tecnologia.
+ <div>
+   <a href="https://github.com/lays-araujooo15">
+</div>
+<div style="display: inline_block"><br>
+  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
+  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+</div>
+<br>
+<div> 
+  <a href="https://instagram.com/araujo_l0" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
+  <a href = "mailto:laysaraujo194@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+  <a href="https://linkedin.com/in/lays-araújo-739231252" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 </div>
 
----
-
-## 💜 Sobre mim
-
-- 🎓 Técnica em Desenvolvimento de Sistemas — concluído em dezembro de 2025.
-- 📚 Graduanda em Análise e Desenvolvimento de Sistemas.
-- 💻 Foco em Desenvolvimento Front-end.
-- 🌱 Atualmente aprofundando meus conhecimentos em JavaScript.
-- 🚀 Aprendendo através de estudos e desafios práticos.
-- 🎯 Buscando oportunidades para iniciar minha carreira na área de desenvolvimento.
-
----
-
-## 🛠️ Tecnologias e ferramentas
-
-<div align="center">
-
-<img height="45" src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode&theme=dark"/>
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=laysaraujo-dev&show_icons=true&theme=midnight-purple&hide_border=true&include_all_commits=true"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=laysaraujo-dev&layout=compact&theme=midnight-purple&hide_border=true"/>
-
-</div>
-
----
-
-## 🌐 Onde me encontrar
-
-<div align="center">
-
-<a href="https://github.com/laysaraujo-dev">
-<img src="https://img.shields.io/badge/GitHub-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4B0082,50:8A2BE2,100:D8B4FE&height=100&section=footer"/>
-
-**💜 Aprendendo, construindo e evoluindo um código de cada vez.**
-
-</div>
 
 
 
